@@ -34,3 +34,4 @@ playwright-report/
 .DS_Store
 *.zip
 /HOTEL_BOOKING/
+/backend/staticfiles/
