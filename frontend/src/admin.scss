@@ -1,0 +1,126 @@
+.staff-frame {
+  --admin-bg: #f6f4eb; --admin-row-line: #e6e1d3; --admin-head: #eeebdf; --admin-head-ink: #3e5446; --admin-hover: #f7f5ed;
+  min-height: 100vh;
+  background: var(--ivory);
+}
+.staff-login-visual img { width: 42px; height: 42px; }
+.staff-content { width: min(1240px, calc(100% - clamp(32px, 8vw, 128px))); margin-inline: auto; padding-block: clamp(1.75rem, 3.5vw, 3.25rem); }
+.staff-heading, .staff-panel-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .65rem 1.25rem; }
+.staff-heading { margin-bottom: 1.4rem; }
+.staff-heading h1 { font-size: clamp(1.75rem, 3vw, 2.25rem); margin-bottom: .35rem; }
+.staff-heading p:last-child, .staff-panel-heading p { margin: 0; color: var(--muted); }
+.staff-date { margin-bottom: .8rem; font-weight: 500; }
+.staff-date span { margin-right: .6rem; color: var(--gold); letter-spacing: .12em; font-size: .7rem; }
+.staff-metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 175px), 1fr)); gap: .85rem; }
+.staff-metric, .staff-panel {
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+.staff-metric { min-height: 98px; padding: 1rem; }
+.staff-metric p { margin-bottom: .4rem; font-size: .87rem; font-weight: 500; }
+.staff-metric strong { display: block; font: clamp(1.65rem, 3vw, 2.4rem) var(--font); color: var(--heading); overflow-wrap: anywhere; }
+.staff-metric small { display: block; margin-top: .45rem; line-height: 1.4; color: var(--muted); }
+.staff-revenue { background: var(--forest); color: #f9f0d9; }
+.staff-revenue strong, .staff-revenue small { color: inherit; }
+.staff-panel { padding: 1rem; }
+.staff-panel h2 { font-size: clamp(1.45rem, 3vw, 2.1rem); margin: 0; }
+.staff-editor, .staff-filters { margin-bottom: 1rem; }
+.staff-filters, .staff-upload, .staff-room-danger {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: .65rem;
+}
+.staff-filters label { flex: 1 1 155px; }
+.staff-upload label { flex: 1 1 200px; }
+.staff-table-wrap { overflow-x: auto; padding: 0; }
+.staff-table { width: 100%; border-collapse: collapse; text-align: left; font-size: .86rem; }
+.staff-table caption { padding: .8rem 1rem; text-align: left; font: 500 1rem var(--font); color: var(--heading); }
+.staff-table th, .staff-table td { padding: .66rem .85rem; border-top: 1px solid var(--admin-row-line); white-space: nowrap; }
+.staff-table thead { background: var(--admin-head); color: var(--admin-head-ink); }
+.staff-table tbody tr:hover { background: var(--admin-hover); }
+.staff-table .plain-button { padding: .2rem 0; }
+.staff-fields { border: 0; padding: 0; margin: 1rem 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; min-width: 0; }
+.staff-full { grid-column: 1 / -1; }
+.staff-photos, .staff-room-danger { margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+.staff-photos h3 { font-size: 1.4rem; }
+.staff-photo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 165px)); gap: .7rem; }
+.staff-photo-grid img { aspect-ratio: 1.45; object-fit: cover; border-radius: 3px; }
+.staff-photo-grid button { margin-right: .55rem; }
+.staff-upload { margin-top: .75rem; }
+.staff-room-danger { align-items: center; color: var(--muted); font-size: .85rem; }
+.staff-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.staff-stack, .staff-report-grid { display: grid; gap: .85rem; }
+.staff-report-grid { margin-top: .9rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.staff-frame .badge[data-status='confirmed'], .staff-frame .badge[data-status='available'] { background: #e0eadb; color: #274c36; }
+.staff-frame .badge[data-status='checked_in'] { background: #dce9e5; color: #1d5146; }
+.staff-frame .badge[data-status='pending'], .staff-frame .badge[data-status='maintenance'] { background: #f5ead3; color: #654a21; }
+.staff-frame .badge[data-status='out_of_service'], .staff-frame .badge[data-status='cancelled'] { background: #f3e3dd; color: #7c3c31; }
+.staff-frame .badge[data-status='checked_out'] { background: #ebe8e0; color: #4c514b; }
+.staff-login { display: grid; grid-template-columns: 1fr 1fr; width: min(950px, calc(100% - 2rem)); margin: clamp(1rem, 10vh, 7rem) auto; }
+.staff-login-visual {
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  min-height: 420px;
+  background: linear-gradient(0deg, #112a22 4%, #193a2e40 100%), #244536 url('/photos/hotel.jpg') center / cover;
+  color: #fff5da;
+  padding: clamp(1.15rem, 4vw, 2.65rem);
+}
+.staff-login-visual p { margin: .6rem 0 .2rem; font: clamp(1.7rem, 4vw, 2.85rem) var(--font); }
+.staff-login-visual small { letter-spacing: .17em; color: #edcf98; }
+.staff-login-form { padding: clamp(1.2rem, 4vw, 3rem); }
+.staff-login-form h1 { font-size: clamp(1.75rem, 3vw, 2.25rem); }
+.staff-login-form > a { display: inline-block; margin-top: 1rem; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 850px) {
+  .staff-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 540px) {
+  .staff-login, .staff-report-grid { grid-template-columns: 1fr; }
+  .staff-login-visual { min-height: 150px; }
+  .staff-fields { grid-template-columns: 1fr; }
+}
+
+/* Payments */
+.staff-frame .badge[data-status='paid'] { background: #e0eadb; color: #274c36; }
+.staff-frame .badge[data-status='partial'], .staff-frame .badge[data-status='pay_at_hotel'] { background: #f5ead3; color: #654a21; }
+.staff-frame .badge[data-status='failed'], .staff-frame .badge[data-status='refunded'] { background: #f3e3dd; color: #7c3c31; }
+.staff-frame .badge[data-status='unpaid'] { background: #ebe8e0; color: #4c514b; }
+.staff-subheading { font-size: 1.15rem; margin: 1.2rem 0 .5rem; }
+.staff-inline-form { display: flex; flex-wrap: wrap; gap: .75rem; align-items: end; margin-top: .75rem; }
+.staff-inline-form label { flex: 1 1 140px; }
+
+.staff-frame .badge[data-status='visible'] { background: #e0eadb; color: #274c36; }
+.staff-frame .badge[data-status='hidden'] { background: #f3e3dd; color: #7c3c31; }
+.review-comment { max-width: 28rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+
+:root[data-theme='dark'] .staff-frame { --admin-bg: #0b1511; --admin-row-line: #26382f; --admin-head: #15261f; --admin-head-ink: #b9cbbf; --admin-hover: #14231c; }
+[data-theme='dark'] .staff-revenue { background: #1d4a38; }
+
+.staff-login-form app-language-switcher { display: block; margin-bottom: var(--s6); }
+.staff-table-wrap { position: relative; max-width: 100%; }
+.staff-editor:has(.staff-table) { overflow-x: auto; }
+.staff-metric strong { font-weight: 500; letter-spacing: -.045em; font-variant-numeric: tabular-nums; }
+.staff-table td, .staff-date { font-variant-numeric: tabular-nums; }
+.staff-filters { padding: var(--s4); background: var(--paper); }
+.overview-heading { display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: var(--s4); margin-bottom: var(--s6); }
+.overview-heading h1 { margin: 0; }
+.overview-heading .staff-filters { padding: 0; background: transparent; margin: 0; }
+.overview-heading input, .overview-heading button { min-height: 40px; }
+.overview-heading .staff-filters label { flex: 1 1 9rem; }
+.overview-section { margin-top: var(--s6); }
+.overview-section h2 { font-size: 1.15rem; margin-bottom: var(--s3); }
+.inventory-metrics { background: var(--drawer-bg); color: var(--drawer-text); padding: var(--s3); border-radius: var(--radius); gap: 0; }
+.inventory-metrics .staff-metric { background: transparent; border: 0; min-height: 0; }
+.inventory-metrics .staff-metric p { color: #d4dccf; }
+.inventory-metrics .staff-metric strong { color: white; }
+.overview-bottom { display: grid; grid-template-columns: 3fr 2fr; gap: var(--s6); }
+.overview-bottom .staff-metrics { grid-template-columns: repeat(auto-fit, minmax(min(100%, 120px), 1fr)); }
+@media (max-width: 850px) { .overview-bottom { grid-template-columns: 1fr; gap: 0; } }
+@media (max-width: 540px) {
+  .inventory-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .staff-filters button { min-height: 44px; }
+}

@@ -1,0 +1,143 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="architecture" name="Three-tier architecture">
+    <mxGraphModel dx="960" dy="1040" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="960" pageHeight="1040" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="page-background" value="" style="rounded=0;arcSize=0;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1.5;html=0;locked=1;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="960" height="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="browser" value="" style="rounded=1;arcSize=14;fillColor=#FFFFFF;strokeColor=#9DB2BF;strokeWidth=1.5;html=0;" vertex="1" parent="1">
+          <mxGeometry x="280" y="106" width="400" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="presentation" value="" style="rounded=1;arcSize=8;fillColor=#EDF5F9;strokeColor=#9CB8C9;strokeWidth=1.5;html=0;" vertex="1" parent="1">
+          <mxGeometry x="48" y="222" width="864" height="164" as="geometry" />
+        </mxCell>
+        <mxCell id="application" value="" style="rounded=1;arcSize=8;fillColor=#EDF5F2;strokeColor=#A1BFB6;strokeWidth=1.5;html=0;" vertex="1" parent="1">
+          <mxGeometry x="48" y="492" width="864" height="201" as="geometry" />
+        </mxCell>
+        <mxCell id="data" value="" style="rounded=1;arcSize=8;fillColor=#F5F3EC;strokeColor=#CBC3AE;strokeWidth=1.5;html=0;" vertex="1" parent="1">
+          <mxGeometry x="48" y="789" width="864" height="206" as="geometry" />
+        </mxCell>
+        <mxCell id="orm" value="" style="rounded=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#CBC3AE;strokeWidth=1.5;html=0;" vertex="1" parent="1">
+          <mxGeometry x="78" y="868" width="244" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="sqlite" value="" style="rounded=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#CBC3AE;strokeWidth=1.5;html=0;" vertex="1" parent="1">
+          <mxGeometry x="563" y="854" width="318" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="browser-angular" style="endArrow=block;endFill=1;endSize=7;strokeColor=#4A6574;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;noEdgeStyle=1;html=0;" edge="1" parent="1" source="browser" target="presentation">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="http-requests" style="endArrow=block;endFill=1;endSize=7;strokeColor=#4A6574;strokeWidth=2;exitX=0.42;exitY=1;entryX=0.42;entryY=0;exitPerimeter=0;entryPerimeter=0;noEdgeStyle=1;html=0;" edge="1" parent="1" source="presentation" target="application">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="http-responses" style="endArrow=block;endFill=1;endSize=7;strokeColor=#4A6574;strokeWidth=2;exitX=0.58;exitY=0;entryX=0.58;entryY=1;exitPerimeter=0;entryPerimeter=0;noEdgeStyle=1;html=0;" edge="1" parent="1" source="application" target="presentation">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="orm-operations" style="endArrow=block;endFill=1;endSize=7;strokeColor=#4A6574;strokeWidth=2;exitX=0.42;exitY=1;entryX=0.42;entryY=0;exitPerimeter=0;entryPerimeter=0;noEdgeStyle=1;html=0;" edge="1" parent="1" source="application" target="data">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="orm-results" style="endArrow=block;endFill=1;endSize=7;strokeColor=#4A6574;strokeWidth=2;exitX=0.58;exitY=0;entryX=0.58;entryY=1;exitPerimeter=0;entryPerimeter=0;noEdgeStyle=1;html=0;" edge="1" parent="1" source="data" target="application">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sqlite-access" style="endArrow=block;endFill=1;endSize=7;strokeColor=#4A6574;strokeWidth=2;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;noEdgeStyle=1;html=0;startArrow=block;startFill=1;startSize=7;" edge="1" parent="1" source="orm" target="sqlite">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="Koktem Park Hotel Booking System" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=37;fontColor=#172B38;fontStyle=1;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="48" y="22" width="864" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Three-tier architecture · Local development" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=21;fontColor=#425967;fontStyle=0;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="49" y="68" width="855" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="browser-title" value="Web browser" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=25;fontColor=#172B38;fontStyle=1;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="280" y="116" width="400" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="browser-users" value="Visitors, guests and authorized staff" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=19;fontColor=#425967;fontStyle=0;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="280" y="144" width="400" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="browser-app-label" value="Loads Angular application" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=19;fontColor=#425967;fontStyle=0;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="500" y="183" width="360" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="presentation-title" value="Presentation layer" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=30;fontColor=#172B38;fontStyle=1;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="78" y="240" width="560" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="presentation-port" value="localhost:4200" style="text;html=0;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=20;fontColor=#28607D;fontStyle=1;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="701" y="243" width="180" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="frontend-stack" value="Angular · TypeScript · HTML · SCSS" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=22;fontColor=#172B38;fontStyle=1;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="78" y="282" width="790" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="frontend-ux" value="Guest website and staff portal · shared navigation" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=21;fontColor=#172B38;fontStyle=0;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="78" y="314" width="810" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="frontend-language" value="English, Russian and Kazakh" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=21;fontColor=#425967;fontStyle=0;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="78" y="344" width="780" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="http-req-label" value="HTTP requests to /api/" style="text;html=0;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=21;fontColor=#172B38;fontStyle=1;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="56" y="406" width="337" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="http-req-cookies" value="Session cookie when signed in" style="text;html=0;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=18;fontColor=#425967;fontStyle=0;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="56" y="433" width="337" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="http-req-csrf" value="X-CSRFToken on writes" style="text;html=0;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=18;fontColor=#425967;fontStyle=0;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="56" y="454" width="337" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="http-resp-label" value="JSON responses" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=21;fontColor=#172B38;fontStyle=1;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="568" y="414" width="330" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="http-resp-cookies" value="Set-Cookie when needed" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=18;fontColor=#425967;fontStyle=0;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="568" y="444" width="330" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="application-title" value="Application layer" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=30;fontColor=#172B38;fontStyle=1;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="78" y="510" width="560" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="application-port" value="localhost:8000" style="text;html=0;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=20;fontColor=#245E51;fontStyle=1;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="701" y="513" width="180" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="backend-stack" value="Django · Django REST Framework" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=22;fontColor=#172B38;fontStyle=1;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="78" y="552" width="800" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="security-label" value="REST API · Session authentication · CSRF · Django permissions" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=21;fontColor=#172B38;fontStyle=0;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="78" y="584" width="812" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="validation-label" value="Server-side validation and business rules" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=21;fontColor=#172B38;fontStyle=0;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="78" y="616" width="800" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="services-label" value="Bookings · Simulated payments · Reviews · Accounts" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=21;fontColor=#425967;fontStyle=0;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="78" y="648" width="810" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="orm-request-label" value="ORM queries and updates" style="text;html=0;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=21;fontColor=#172B38;fontStyle=1;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="55" y="717" width="338" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="orm-request-desc" value="Django models and transactions" style="text;html=0;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=18;fontColor=#425967;fontStyle=0;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="54" y="744" width="339" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="orm-result-label" value="Records or write errors" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=21;fontColor=#172B38;fontStyle=1;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="568" y="728" width="328" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="data-title" value="Data layer" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=30;fontColor=#172B38;fontStyle=1;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="78" y="806" width="560" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="orm-title" value="Django ORM" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=24;fontColor=#172B38;fontStyle=1;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="78" y="880" width="244" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="orm-description" value="Data access" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=20;fontColor=#425967;fontStyle=0;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="78" y="916" width="244" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="sql-access-label" value="SQL reads and writes" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=20;fontColor=#654F30;fontStyle=1;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="330" y="880" width="225" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="sqlite-title" value="SQLite" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=24;fontColor=#172B38;fontStyle=1;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="582" y="864" width="279" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="sqlite-relations" value="Relational tables · PKs and FKs" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=18;fontColor=#172B38;fontStyle=0;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="582" y="903" width="280" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="sqlite-integrity" value="Constraints and SQL triggers" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;fontFamily=Arial;fontSize=18;fontColor=#172B38;fontStyle=0;spacing=0;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="582" y="936" width="280" height="23" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

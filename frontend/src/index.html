@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Koktem Park Hotel | Almaty</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore rooms and suites, check availability and reserve a stay at Koktem Park Hotel in Almaty, Kazakhstan.">
+  <meta name="theme-color" content="#18362c">
+  <script>
+    try {
+      var t = localStorage.getItem('koktem.theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.dataset.theme = t;
+      document.querySelector('meta[name="theme-color"]').content = t === 'dark' ? '#0e1914' : '#18362c';
+    } catch (e) {}
+  </script>
+  <link rel="icon" href="/koktem.svg" type="image/svg+xml">
+</head>
+<body>
+  <app-root></app-root>
+</body>
+</html>

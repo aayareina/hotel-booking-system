@@ -1,0 +1,40 @@
+@use 'fonts';
+
+$compact: 40rem;
+$collapse-nav: 60rem;
+
+:root {
+  color-scheme: light;
+  --ivory: #f6f4ed;
+  --cream: #edece4;
+  --paper: #fff;
+  --forest: #192e25;
+  --forest-dark: #14261e;
+  --heading: #192e25;
+  --on-light: #192e25;
+  --ink: #26392f;
+  --muted: #536459;
+  --gold: #75603b;
+  --champagne: #b5a17b;
+  --line: #d8d9ce;
+  --drawer-bg: #192e25;
+  --drawer-text: #f6f4ed;
+  --selection: #395347;
+  --font: 'Inter Variable', system-ui, sans-serif;
+  --s1: .25rem;
+  --s2: .5rem;
+  --s3: .75rem;
+  --s4: 1rem;
+  --s6: 1.5rem;
+  --s8: 2rem;
+  --radius: 4px;
+  --shadow: 0 8px 28px #192e2514;
+  --focus: #987138;
+  --transition: 180ms ease;
+  --layer-header: 5;
+  --layer-popover: 10;
+  --layer-skip: 15;
+  color: var(--ink);
+  background: var(--ivory);
+  font-family: var(--font);
+}

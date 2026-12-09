@@ -1,0 +1,65 @@
+<div class="staff-heading"><div><h1>{{ 'nav.rooms' | t }}</h1><p>{{ 'staff.roomsHint' | t }}</p></div>
+  @if (can()?.addRoom) { <button class="button" type="button" (click)="add()" [disabled]="action.saving() || result.loading()">{{ 'staff.addRoom' | t }}</button> }
+</div>
+@if (action.feedback()) { <p class="notice success" role="status">{{ action.feedback() | t }}</p> }
+@if (action.error()) { <p class="notice error" role="alert">{{ action.error() }}</p> }
+@if (creating() || editing()) {
+  <section class="staff-panel staff-editor" aria-labelledby="room-editor">
+    <div class="staff-panel-heading"><h2 id="room-editor">{{ creating() ? ('staff.addRoom' | t) : ('common.room' | t:{number:editing()?.room_number || ''}) }}</h2><button class="plain-button" type="button" (click)="close()" [disabled]="action.saving()">{{ 'member.close' | t }}</button></div>
+    <form [formGroup]="form" (ngSubmit)="save()" class="staff-form">
+      <fieldset [disabled]="action.saving() || (!creating() && !can()?.changeRoom)" class="staff-fields">
+        <label>{{ 'staff.roomNumber' | t }}<input formControlName="room_number" maxlength="20" /></label>
+        <label>{{ 'rooms.type' | t }}<select formControlName="room_type"><option [ngValue]="0">{{ 'staff.chooseType' | t }}</option>
+          @for (type of result.data()?.types || []; track type.id) { <option [ngValue]="type.id">{{ type.name | content }}</option> }
+        </select></label>
+        <label>{{ 'staff.rateKzt' | t }}<input inputmode="decimal" formControlName="price_per_night" /></label>
+        <label>{{ 'staff.capacity' | t }}<input type="number" min="1" max="32767" formControlName="capacity" /></label>
+        <label>{{ 'staff.roomStatus' | t }}<select formControlName="status">@for (status of statuses; track status) { <option [value]="status">{{ label(status) }}</option> }</select></label>
+        <label class="staff-full">{{ 'member.description' | t }}<textarea rows="3" formControlName="description"></textarea></label>
+      </fieldset>
+      @if (form.touched && form.invalid) { <p class="field-error">{{ 'staff.roomError' | t }}</p> }
+      @if (creating() || can()?.changeRoom) { <button class="button" [disabled]="action.saving()">{{ 'staff.saveRoom' | t }}</button> }
+    </form>
+    @if (editing(); as room) {
+      <div class="staff-photos">
+        <h3>{{ 'staff.photos' | t }}</h3>
+        @if (!room.images.length) { <p class="muted">{{ 'staff.noPhotos' | t }}</p> }
+        <div class="staff-photo-grid">
+          @for (image of room.images; track image.id) {
+            <div><img [src]="image.image" [alt]="'staff.roomPhoto' | t" (error)="fallback($event)" />
+              @if (image.is_primary) { <span class="badge">{{ 'staff.primary' | t }}</span> }
+              @else if (can()?.changePhoto) { <button class="plain-button" (click)="primary(room, image)" [disabled]="action.saving()">{{ 'staff.makePrimary' | t }}</button> }
+              @if (can()?.deletePhoto) { <button class="plain-button" (click)="deletePhoto(room, image)" [disabled]="action.saving()">{{ 'member.remove' | t }}</button> }
+            </div>
+          }
+        </div>
+        @if (can()?.addPhoto) {
+          <div class="staff-upload"><label>{{ 'staff.formats' | t }}<input #photoInput type="file" accept="image/jpeg,image/png,image/webp" (change)="choose($event)" /></label>
+          <button class="button outline" (click)="upload(room, photoInput)" [disabled]="!photo() || action.saving()">{{ 'member.upload' | t }}</button></div>
+        }
+      </div>
+      <div class="staff-room-danger">
+        @if (room.has_history) {
+          <span>{{ 'staff.keptHistory' | t }}</span>
+          @if (can()?.changeRoom && room.status !== 'out_of_service') { <button class="button outline" (click)="deactivate(room)" [disabled]="action.saving()">{{ 'staff.deactivate' | t }}</button> }
+        } @else if (can()?.deleteRoom) {
+          <button class="button outline" (click)="remove(room)" [disabled]="action.saving()">{{ 'staff.deleteRoom' | t }}</button>
+        }
+      </div>
+    }
+  </section>
+}
+@if (result.loading()) { <p class="notice" role="status">{{ 'member.loading' | t }}</p> }
+@else if (result.error()) { <p class="notice error" role="alert">{{ result.error() }}</p><button class="button outline" (click)="load()">{{ 'bk.retry' | t }}</button> }
+@else if (result.data(); as inventory) {
+  <div class="staff-panel staff-table-wrap">
+    <table class="staff-table"><caption>{{ 'nav.rooms' | t }} · {{ inventory.rooms.length }}</caption>
+      <thead><tr><th>{{ 'staff.room' | t }}</th><th>{{ 'staff.type' | t }}</th><th>{{ 'staff.capacity' | t }}</th><th>{{ 'staff.nightlyRate' | t }}</th><th>{{ 'member.status' | t }}</th><th><span class="visually-hidden">{{ 'staff.actions' | t }}</span></th></tr></thead>
+      <tbody>@for (room of inventory.rooms; track room.id) {
+        <tr><th scope="row">{{ room.room_number }}</th><td>{{ room.room_type_name | content }}</td><td>{{ room.capacity }}</td><td>{{ money(room.price_per_night) }}</td>
+          <td><span class="badge" [attr.data-status]="room.status">{{ label(room.status) }}</span></td>
+          <td><button class="plain-button" (click)="select(room)" [disabled]="action.saving()">{{ 'staff.manage' | t }}</button></td></tr>
+      } @empty { <tr><td colspan="6">{{ 'staff.noRooms' | t }}</td></tr> }</tbody>
+    </table>
+  </div>
+}

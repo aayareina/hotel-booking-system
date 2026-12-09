@@ -1,0 +1,11 @@
+<app-hotel-header [groups]="groups()" [signedIn]="!!auth.user()" [busy]="leaving()" (signOut)="logout()" />
+@if (error()) { <p class="notice error shell" role="alert">{{ error() }}</p> }
+<main id="main" tabindex="-1"><router-outlet /></main>
+<footer class="site-footer">
+  <div class="shell footer-grid">
+    <div><p class="footer-name">Koktem Park Hotel</p><p>{{ 'footer.tagline' | t }}</p></div>
+    <div><p class="eyebrow">{{ 'footer.explore' | t }}</p><a routerLink="/rooms">{{ 'footer.rooms' | t }}</a><a routerLink="/bookings">{{ 'footer.bookings' | t }}</a></div>
+    <div><p class="eyebrow">{{ 'footer.touch' | t }}</p><a routerLink="/contact">{{ 'footer.contact' | t }}</a></div>
+  </div>
+  <div class="shell footer-base"><span>{{ 'footer.copy' | t }}</span><span>{{ 'footer.note' | t }}</span></div>
+</footer>

@@ -1,0 +1,443 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="Draw.io" compressed="false">
+  <diagram id="use-case-overview" name="Use-case overview">
+    <mxGraphModel dx="1440" dy="824" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1440" pageHeight="824" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="frame" value="" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#69909A;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="204" y="108" width="1032" height="680" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="Use-case overview" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=29;fontColor=#182B36;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="36" y="20" width="1384" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Representative actor goals. The companion diagrams show the full catalog." style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=16;fontColor=#405762;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="36" y="64" width="1384" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="subject" value="Koktem Park Hotel Booking System" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=20;fontColor=#182B36;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="228" y="120" width="1192" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="public-group" value="Public website" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#14534B;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="241" y="175" width="1179" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="visitor-overview" value="Unauthenticated&lt;br&gt;Visitor" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#182B36;strokeColor=#182B36;fillColor=none;strokeWidth=2.4;spacingTop=15;" vertex="1" parent="1">
+          <mxGeometry x="74" y="249" width="48" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="U03" value="Browse rooms" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EDF4F6;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="317.0" y="216.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="visitor-overview-U03" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=1;exitY=0.423;entryX=0;entryY=0.5;" edge="1" parent="1" source="visitor-overview" target="U03">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="283" y="247" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="U04" value="Search and filter rooms" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EDF4F6;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="317.0" y="293.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="visitor-overview-U04" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=1;exitY=0.423;entryX=0;entryY=0.5;" edge="1" parent="1" source="visitor-overview" target="U04">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="283" y="324" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="U02" value="Sign in as a guest" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EDF4F6;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="317.0" y="370.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="visitor-overview-U02" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=1;exitY=0.423;entryX=0;entryY=0.5;" edge="1" parent="1" source="visitor-overview" target="U02">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="283" y="401" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="stay-group" value="Guest reservations" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#14534B;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="241" y="469" width="1179" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="guest-overview" value="Authenticated&lt;br&gt;Guest" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#182B36;strokeColor=#182B36;fillColor=none;strokeWidth=2.4;spacingTop=15;" vertex="1" parent="1">
+          <mxGeometry x="74" y="579" width="48" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="G01" value="Create a reservation" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EAF4EF;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="317.0" y="510.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="guest-overview-G01" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=1;exitY=0.423;entryX=0;entryY=0.5;" edge="1" parent="1" source="guest-overview" target="G01">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="283" y="541" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="G03" value="Choose payment option&lt;br&gt;or make a simulated payment" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EAF4EF;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="317.0" y="587.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="guest-overview-G03" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=1;exitY=0.423;entryX=0;entryY=0.5;" edge="1" parent="1" source="guest-overview" target="G03">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="283" y="618" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="G04" value="View booking history" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EAF4EF;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="317.0" y="664.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="guest-overview-G04" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=1;exitY=0.423;entryX=0;entryY=0.5;" edge="1" parent="1" source="guest-overview" target="G04">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="283" y="695" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="staff-group" value="Hotel operations" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#14534B;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="772" y="175" width="648" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="staff-overview" value="Authorized Staff /&lt;br&gt;Administrator" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#182B36;strokeColor=#182B36;fillColor=none;strokeWidth=2.4;spacingTop=15;" vertex="1" parent="1">
+          <mxGeometry x="1318" y="416" width="48" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="S01" value="Sign in to staff portal" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EBF1F7;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="811.0" y="216.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="staff-overview-S01" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=0;exitY=0.423;entryX=1;entryY=0.5;" edge="1" parent="1" source="staff-overview" target="S01">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="1171" y="247" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="S02" value="View management dashboard" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EBF1F7;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="811.0" y="299.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="staff-overview-S02" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=0;exitY=0.423;entryX=1;entryY=0.5;" edge="1" parent="1" source="staff-overview" target="S02">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="1171" y="330" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="S03" value="Manage rooms and photos" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EBF1F7;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="811.0" y="382.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="staff-overview-S03" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=0;exitY=0.423;entryX=1;entryY=0.5;" edge="1" parent="1" source="staff-overview" target="S03">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="1171" y="413" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="S05" value="Manage reservations" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EBF1F7;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="811.0" y="465.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="staff-overview-S05" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=0;exitY=0.423;entryX=1;entryY=0.5;" edge="1" parent="1" source="staff-overview" target="S05">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="1171" y="496" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="S07" value="Check in a guest" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EBF1F7;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="811.0" y="548.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="staff-overview-S07" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=0;exitY=0.423;entryX=1;entryY=0.5;" edge="1" parent="1" source="staff-overview" target="S07">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="1171" y="579" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="S12" value="View reports" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EBF1F7;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="811.0" y="631.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="staff-overview-S12" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=0;exitY=0.423;entryX=1;entryY=0.5;" edge="1" parent="1" source="staff-overview" target="S12">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="1171" y="662" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="authorization" value="Staff operations require the relevant permissions." style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#405762;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="772" y="743" width="648" height="22" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="visitor-and-guest-use-cases" name="Visitor and guest use cases">
+    <mxGraphModel dx="1580" dy="1264" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1580" pageHeight="1264" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="frame" value="" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#69909A;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="204" y="108" width="1172" height="1120" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="Visitor and guest use cases" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=29;fontColor=#182B36;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="36" y="20" width="1524" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Public discovery, booking and personal account functions" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=16;fontColor=#405762;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="36" y="64" width="1524" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="subject" value="Koktem Park Hotel Booking System" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=20;fontColor=#182B36;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="228" y="120" width="1332" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="public-group" value="Public website" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#14534B;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="252" y="171" width="1308" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="visitor-detail" value="Unauthenticated&lt;br&gt;Visitor" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#182B36;strokeColor=#182B36;fillColor=none;strokeWidth=2.4;spacingTop=15;" vertex="1" parent="1">
+          <mxGeometry x="76" y="406" width="48" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="U01" value="Register an account" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EDF4F6;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="322.0" y="210.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="visitor-detail-U01" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=1;exitY=0.423;entryX=0;entryY=0.5;" edge="1" parent="1" source="visitor-detail" target="U01">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="288" y="241" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="U02" value="Sign in as a guest" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EDF4F6;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="322.0" y="288.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="visitor-detail-U02" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=1;exitY=0.423;entryX=0;entryY=0.5;" edge="1" parent="1" source="visitor-detail" target="U02">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="288" y="319" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="U03" value="Browse rooms" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EDF4F6;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="322.0" y="366.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="visitor-detail-U03" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=1;exitY=0.423;entryX=0;entryY=0.5;" edge="1" parent="1" source="visitor-detail" target="U03">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="288" y="397" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="U04" value="Search and filter rooms" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EDF4F6;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="322.0" y="444.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="visitor-detail-U04" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=1;exitY=0.423;entryX=0;entryY=0.5;" edge="1" parent="1" source="visitor-detail" target="U04">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="288" y="475" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="U05" value="Check room availability" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EDF4F6;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="322.0" y="522.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="visitor-detail-U05" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=1;exitY=0.423;entryX=0;entryY=0.5;" edge="1" parent="1" source="visitor-detail" target="U05">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="288" y="553" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="U06" value="View room details" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EDF4F6;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="322.0" y="600.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="visitor-detail-U06" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=1;exitY=0.423;entryX=0;entryY=0.5;" edge="1" parent="1" source="visitor-detail" target="U06">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="288" y="631" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="U07" value="Contact the hotel" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EDF4F6;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="322.0" y="678.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="visitor-detail-U07" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=1;exitY=0.423;entryX=0;entryY=0.5;" edge="1" parent="1" source="visitor-detail" target="U07">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="288" y="709" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="account-group" value="Personal account" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#14534B;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="252" y="769" width="1308" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="guest-account" value="Authenticated&lt;br&gt;Guest" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#182B36;strokeColor=#182B36;fillColor=none;strokeWidth=2.4;spacingTop=15;" vertex="1" parent="1">
+          <mxGeometry x="76" y="954" width="48" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="A01" value="Manage personal profile" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#F1F3F7;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="322.0" y="808.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="guest-account-A01" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=1;exitY=0.423;entryX=0;entryY=0.5;" edge="1" parent="1" source="guest-account" target="A01">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="288" y="839" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="A02" value="Change password" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#F1F3F7;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="322.0" y="886.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="guest-account-A02" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=1;exitY=0.423;entryX=0;entryY=0.5;" edge="1" parent="1" source="guest-account" target="A02">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="288" y="917" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="A03" value="Manage language preferences" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#F1F3F7;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="322.0" y="964.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="guest-account-A03" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=1;exitY=0.423;entryX=0;entryY=0.5;" edge="1" parent="1" source="guest-account" target="A03">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="288" y="995" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="A04" value="View notifications" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#F1F3F7;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="322.0" y="1042.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="guest-account-A04" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=1;exitY=0.423;entryX=0;entryY=0.5;" edge="1" parent="1" source="guest-account" target="A04">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="288" y="1073" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="A05" value="Sign out" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#F1F3F7;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="322.0" y="1120.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="guest-account-A05" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=1;exitY=0.423;entryX=0;entryY=0.5;" edge="1" parent="1" source="guest-account" target="A05">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="288" y="1151" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="booking-group" value="Reservations and guest activity" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#14534B;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="913" y="171" width="647" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="guest-booking" value="Authenticated&lt;br&gt;Guest" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#182B36;strokeColor=#182B36;fillColor=none;strokeWidth=2.4;spacingTop=15;" vertex="1" parent="1">
+          <mxGeometry x="1456" y="516" width="48" height="78" as="geometry"><mxPoint x="22" y="0" as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="G01" value="Create a reservation" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EAF4EF;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="926.5" y="210.0" width="355" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="guest-booking-G01" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=0;exitY=0.423;entryX=1;entryY=0.5;" edge="1" parent="1" source="guest-booking" target="G01">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="1315.5" y="241" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="G02" value="Select optional extras" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EAF4EF;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="926.5" y="295.0" width="355" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="guest-booking-G02" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=0;exitY=0.423;entryX=1;entryY=0.5;" edge="1" parent="1" source="guest-booking" target="G02">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="1315.5" y="326" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="G03" value="Choose payment option&lt;br&gt;or make a simulated payment" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EAF4EF;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="926.5" y="380.0" width="355" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="guest-booking-G03" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=0;exitY=0.423;entryX=1;entryY=0.5;" edge="1" parent="1" source="guest-booking" target="G03">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="1315.5" y="411" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="G04" value="View booking history" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EAF4EF;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="926.5" y="465.0" width="355" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="guest-booking-G04" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=0;exitY=0.423;entryX=1;entryY=0.5;" edge="1" parent="1" source="guest-booking" target="G04">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="1315.5" y="496" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="G05" value="Cancel own reservation" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EAF4EF;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="926.5" y="550.0" width="355" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="guest-booking-G05" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=0;exitY=0.423;entryX=1;entryY=0.5;" edge="1" parent="1" source="guest-booking" target="G05">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="1315.5" y="581" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="G06" value="Submit a Verified Stay review" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EAF4EF;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="926.5" y="635.0" width="355" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="guest-booking-G06" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=0;exitY=0.423;entryX=1;entryY=0.5;" edge="1" parent="1" source="guest-booking" target="G06">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="1315.5" y="666" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="G07" value="Manage favorites" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EAF4EF;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="926.5" y="720.0" width="355" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="guest-booking-G07" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=0;exitY=0.423;entryX=1;entryY=0.5;" edge="1" parent="1" source="guest-booking" target="G07">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="1315.5" y="751" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="G08" value="Manage own reviews" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EAF4EF;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="926.5" y="805.0" width="355" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="guest-booking-G08" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=0;exitY=0.423;entryX=1;entryY=0.5;" edge="1" parent="1" source="guest-booking" target="G08">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="1315.5" y="836" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="G09" value="View payment history" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EAF4EF;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="926.5" y="890.0" width="355" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="guest-booking-G09" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=0;exitY=0.423;entryX=1;entryY=0.5;" edge="1" parent="1" source="guest-booking" target="G09">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="1315.5" y="921" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="G02-G01" value="«extend»" style="dashed=1;endArrow=open;endFill=0;strokeColor=#14534B;strokeWidth=1.6;fontSize=15;fontColor=#14534B;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="G02" target="G01">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="849.5" y="326" />
+              <mxPoint x="849.5" y="241" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="guest-note" value="Booking and review conditions" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#14534B;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="931" y="994" width="629" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="guest-note-body" value="The guest acts on their own reservations.&lt;br&gt;A Verified Stay review requires a matching,&lt;br&gt;checked-out reservation without a review." style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#405762;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="931" y="1028" width="629" height="63" as="geometry" />
+        </mxCell>
+        <mxCell id="repeat-note" value="The two guest symbols represent the same actor." style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#405762;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="931" y="1153" width="629" height="22" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="staff-use-cases" name="Staff use cases">
+    <mxGraphModel dx="1580" dy="1018" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1580" pageHeight="1018" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="frame" value="" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#69909A;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="204" y="108" width="1172" height="874" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="Staff use cases" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=29;fontColor=#182B36;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="36" y="20" width="1524" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Management permissions determine which operations staff can perform." style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=16;fontColor=#405762;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="36" y="64" width="1524" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="subject" value="Koktem Park Hotel Booking System" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=20;fontColor=#182B36;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="228" y="120" width="1332" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="management-group" value="Staff access and hotel operations" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#14534B;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="253" y="171" width="1307" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="staff-operations" value="Authorized Staff /&lt;br&gt;Administrator" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#182B36;strokeColor=#182B36;fillColor=none;strokeWidth=2.4;spacingTop=15;" vertex="1" parent="1">
+          <mxGeometry x="76" y="530" width="48" height="78" as="geometry"><mxPoint x="-22" y="0" as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="S01" value="Sign in to staff portal" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EBF1F7;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="322.0" y="210.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="staff-operations-S01" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=1;exitY=0.423;entryX=0;entryY=0.5;" edge="1" parent="1" source="staff-operations" target="S01">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="288" y="241" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="S02" value="View management dashboard" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EBF1F7;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="322.0" y="288.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="staff-operations-S02" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=1;exitY=0.423;entryX=0;entryY=0.5;" edge="1" parent="1" source="staff-operations" target="S02">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="288" y="319" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="S03" value="Manage rooms and photos" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EBF1F7;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="322.0" y="366.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="staff-operations-S03" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=1;exitY=0.423;entryX=0;entryY=0.5;" edge="1" parent="1" source="staff-operations" target="S03">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="288" y="397" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="S04" value="Manage room types&lt;br&gt;(Django Admin)" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EBF1F7;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="322.0" y="444.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="staff-operations-S04" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=1;exitY=0.423;entryX=0;entryY=0.5;" edge="1" parent="1" source="staff-operations" target="S04">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="288" y="475" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="S05" value="Manage reservations" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EBF1F7;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="322.0" y="522.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="staff-operations-S05" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=1;exitY=0.423;entryX=0;entryY=0.5;" edge="1" parent="1" source="staff-operations" target="S05">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="288" y="553" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="S06" value="Search and view guests" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EBF1F7;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="322.0" y="600.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="staff-operations-S06" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=1;exitY=0.423;entryX=0;entryY=0.5;" edge="1" parent="1" source="staff-operations" target="S06">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="288" y="631" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="S07" value="Check in a guest" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EBF1F7;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="322.0" y="678.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="staff-operations-S07" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=1;exitY=0.423;entryX=0;entryY=0.5;" edge="1" parent="1" source="staff-operations" target="S07">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="288" y="709" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="S08" value="Check out a guest" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EBF1F7;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="322.0" y="756.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="staff-operations-S08" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=1;exitY=0.423;entryX=0;entryY=0.5;" edge="1" parent="1" source="staff-operations" target="S08">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="288" y="787" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="S09" value="Manage payments&lt;br&gt;and simulated refunds" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EBF1F7;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="322.0" y="834.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="staff-operations-S09" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=1;exitY=0.423;entryX=0;entryY=0.5;" edge="1" parent="1" source="staff-operations" target="S09">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="288" y="865" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="oversight-group" value="Moderation, configuration and reporting" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#14534B;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="896" y="171" width="664" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="staff-account" value="Authorized Staff /&lt;br&gt;Administrator" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#182B36;strokeColor=#182B36;fillColor=none;strokeWidth=2.4;spacingTop=15;" vertex="1" parent="1">
+          <mxGeometry x="1456" y="530" width="48" height="78" as="geometry"><mxPoint x="22" y="0" as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="S10" value="Moderate reviews" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EBF1F7;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="941.0" y="210.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="staff-account-S10" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=0;exitY=0.423;entryX=1;entryY=0.5;" edge="1" parent="1" source="staff-account" target="S10">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="1301" y="241" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="S11" value="Manage extras and prices&lt;br&gt;(Django Admin)" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EBF1F7;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="941.0" y="288.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="staff-account-S11" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=0;exitY=0.423;entryX=1;entryY=0.5;" edge="1" parent="1" source="staff-account" target="S11">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="1301" y="319" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="S12" value="View reports" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EBF1F7;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="941.0" y="366.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="staff-account-S12" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=0;exitY=0.423;entryX=1;entryY=0.5;" edge="1" parent="1" source="staff-account" target="S12">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="1301" y="397" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="S13" value="View Activity Log" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#EBF1F7;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="941.0" y="444.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="staff-account-S13" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=0;exitY=0.423;entryX=1;entryY=0.5;" edge="1" parent="1" source="staff-account" target="S13">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="1301" y="475" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="account-group" value="Personal account" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#14534B;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="896" y="541" width="664" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="A01" value="Manage personal profile" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#F1F3F7;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="941.0" y="579.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="staff-account-A01" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=0;exitY=0.423;entryX=1;entryY=0.5;" edge="1" parent="1" source="staff-account" target="A01">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="1301" y="610" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="A02" value="Change password" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#F1F3F7;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="941.0" y="657.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="staff-account-A02" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=0;exitY=0.423;entryX=1;entryY=0.5;" edge="1" parent="1" source="staff-account" target="A02">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="1301" y="688" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="A03" value="Manage language preferences" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#F1F3F7;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="941.0" y="735.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="staff-account-A03" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=0;exitY=0.423;entryX=1;entryY=0.5;" edge="1" parent="1" source="staff-account" target="A03">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="1301" y="766" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="A04" value="View notifications" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#F1F3F7;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="941.0" y="813.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="staff-account-A04" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=0;exitY=0.423;entryX=1;entryY=0.5;" edge="1" parent="1" source="staff-account" target="A04">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="1301" y="844" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="A05" value="Sign out" style="ellipse;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#182B36;fillColor=#F1F3F7;strokeColor=#69909A;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="941.0" y="891.0" width="326" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="staff-account-A05" value="" style="endArrow=none;startArrow=none;strokeColor=#57727D;strokeWidth=1.45;exitX=0;exitY=0.423;entryX=1;entryY=0.5;" edge="1" parent="1" source="staff-account" target="A05">
+          <mxGeometry as="geometry" relative="1"><Array as="points"><mxPoint x="1301" y="922" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="repeat-note" value="The two staff symbols represent the same actor." style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#405762;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="254" y="934" width="664" height="22" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
