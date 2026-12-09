@@ -1,0 +1,1 @@
+{"rewrites":[{"source":"/api/(.*)","destination":"https://hotel-booking-api-qpa0.onrender.com/api/$1"}]}
